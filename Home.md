@@ -228,7 +228,7 @@ Sau khi cài đặt xong, ta phải khai báo tên plugin này trong file packag
     }
 
 Cách biết version của plugin:
-Sau khi cài đặt xong, của sổ terminal sẽ cho ta biết phiên bản của plugin đó.
+Sau khi cài đặt xong, của sổ terminal sẽ cho ta biết phiên bản của plugin đó.<br>
 ![](https://raw.githubusercontent.com/riv-dev/gruntfile/master/images/gr01.png)<br>
 
 ##Các plugin có thể áp dụng:
