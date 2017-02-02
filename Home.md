@@ -219,7 +219,8 @@ có nghĩa là tìm soát tất cả các ổ cứng, soát tất cả các thư
 ##CÁCH CÀI ĐẶT 1 PLUGIN
 Trong cửa sổ Terminal, gõ:
 
-    npm i grunt-assemble
+    npm i grunt-assemble --save-dev
+    npm install grunt-contrib-watch --save-dev
 Sau khi cài đặt xong, ta phải khai báo tên plugin này trong file package.json, cách khai báo như sau:
 
     "devDependencies": {
