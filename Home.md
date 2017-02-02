@@ -144,6 +144,10 @@ Tiến trình này dùng để theo dõi các thay đổi trong file SASS và ex
         }
     }
 
+task **sass:{}** là tên tuỳ đặt, có thể có  **sass1:{}**, **sass2:{}**,...trong mỗi task, chúng ta có nhiều targets(files,tasks,options...).
+
+Tuỳ mỗi plugin mà chúng ta sẽ có các targets khác nhau.
+
 #TIẾN TRÌNH UGLIFY
 Để biên dịch/nén file JS, dùng tiến trình uglify,**grunt-contrib-uglify** là 1 plugin dùng để build thư viện JS. 
 
