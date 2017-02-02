@@ -221,6 +221,9 @@ Trong cửa sổ Terminal, gõ:
 
     npm i grunt-assemble --save-dev
     npm install grunt-contrib-watch --save-dev
+
+    ----------------------
+    Chú ý: trước khi cài đặt plugin, ta phải di chuyển tới thư mục "_dev"
 Sau khi cài đặt xong, ta phải khai báo tên plugin này trong file package.json, cách khai báo như sau:
 
     "devDependencies": {
