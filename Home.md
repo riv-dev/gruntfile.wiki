@@ -1,11 +1,11 @@
-#GRUNTFILE LÀ GÌ.
-Grunt là 1 công cụ để build code cũng như tự động thực thi các task lặp đi lặp lại (task runner). Công việc của task runner có thể kể đến như nén, biên dịch các file scss, javascript.
+#GRUNT LÀ GÌ.
+Grunt là 1 công cụ để biên dịch Less, Sass ra CSS. Nén CSS, JS ra Minify. Gộp nhiều file thành 1 file.
 
 Nếu bạn đang viết những ứng dụng Javascript hoặc đang phát triển một trang Web, bạn sẽ cần đến các công cụ giúp bạn một số việc như minify css, js, hoặc biên dịch scss, coffeescript, v.v… 
 
 Những dự án nhỏ, có thể làm thủ công các công đoạn trên, nhưng nếu có nhiều công việc cần làm thì thực hiện chúng một cách riêng rẽ đúng là cực hình. Khi đó bạn cần đến GRUNT để thực thi các công cụ đó hoàn toàn tự động.
 
-#TẠI SAO DÙNG GRUNTFILE.
+#TẠI SAO DÙNG GRUNT.
 1. Số lượng plugin lớn.
 2. Hỗ trợ tốt việc chạy tự động các task.
 3. Thay đổi mục đích công việc một cách nhanh chóng.
