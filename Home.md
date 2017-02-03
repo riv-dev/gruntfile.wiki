@@ -93,28 +93,6 @@ Hai file linh hồn của Grunt là package.json và Gruntfile.js.
 				ext: '.min.css'
 			}
 		},
-		browserSync: {
-			dev: {
-				bsFiles: {
-					src : [
-						'../common/css/*.css',
-						'../**/*html',
-					]
-				},
-				options: {
-					watchTask: true,
-					watchOptions: {
-						ignoreInitial: true
-					},
-					server: 'pathRoot',
-					startPath: 'domain/path',
-					notify: {
-						styles: ['display: none','background-color: #1B2032']
-					}
-				}
-			}
-		}
-
 	});
 	var taskName;
 	for(taskName in pkg.devDependencies) {
@@ -122,7 +100,7 @@ Hai file linh hồn của Grunt là package.json và Gruntfile.js.
 			grunt.loadNpmTasks(taskName);
 		}
 	}
-	grunt.registerTask('default', ['browserSync','watch:sass']);
+	grunt.registerTask('default', ['watch:sass']);
 	grunt.registerTask('eatwarnings', function() {
 			grunt.warn = grunt.fail.warn = function(warning) {
 					grunt.log.error(warning);
