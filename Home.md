@@ -13,8 +13,10 @@ Những dự án nhỏ, có thể làm thủ công các công đoạn trên, nh�
 #DÙNG NHƯ THẾ NÀO
 Hai file linh hồn của Grunt là package.json và Gruntfile.js.
 
-- Package định nghĩa tất cả **devDependencies** của bên thứ ba mà bạn sẽ sử dụng.
-- Gruntfile thì để cho bạn kiểm soát cách mà chúng được sử dụng. 
+- Package.json: Tập tin này được dùng để định nghĩa thông tin dự án, liệt kê các plugin sử dụng vào task **devDependencies**.
+
+- Gruntfile.js: Được sử dụng để cấu hình, kiểm soát, thực thi các task.
+
 
 **Dưới đây là một file package.json đơn giản:**
 
