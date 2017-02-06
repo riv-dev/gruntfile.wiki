@@ -124,6 +124,8 @@ Tiến trình này dùng để theo dõi các thay đổi trong file SASS và ex
 
 task **sass:{}** là tên tuỳ đặt, có thể có  **sass1:{}**, **sass2:{}**,...trong mỗi task, chúng ta có nhiều targets(files,tasks,options...).
 
+Ở đây ta cần biên dịch SASS nên đặt task **sass:{}** để dễ quan sát, ta có thể thêm task có các tên như **CSS**, **JS**,...
+
 Tuỳ mỗi plugin mà chúng ta sẽ có các targets khác nhau.
 
 #TIẾN TRÌNH UGLIFY
