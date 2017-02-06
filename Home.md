@@ -4,7 +4,7 @@ Grunt là 1 công cụ để biên dịch Less, Sass ra CSS. Nén CSS, JS ra Min
 Những dự án nhỏ, có thể làm thủ công các công đoạn trên, nhưng nếu có nhiều công việc cần làm thì thực hiện chúng một cách riêng rẽ đúng là cực hình. Khi đó bạn cần đến GRUNT để thực thi các công cụ đó hoàn toàn tự động.
 
 #TẠI SAO DÙNG GRUNT.
-1. Số lượng plugin lớn, 
+1. Số lượng plugin lớn.
 2. Có nhiều forums và nhận được nhiều support từ cộng đồng.
 3. Hỗ trợ tốt việc chạy tự động các task.
 
