@@ -214,6 +214,7 @@ Bạn cần thực hiện 4 bước:
 
 ##CÁCH CÀI ĐẶT 1 PLUGIN
 Chú ý: trước khi cài đặt plugin, ta phải di chuyển tới thư mục "_dev"
+
 Trong cửa sổ Terminal, gõ:
 
     npm i grunt-assemble --save-dev
