@@ -202,20 +202,23 @@ có nghĩa là tìm soát tất cả các ổ cứng, soát tất cả các thư
 
 ##TẠO 1 TASK ĐƠN GIẢN
 Bạn cần thực hiện 4 bước:
+
 1. Cài đặt 1 plugin.
+
 2. Khai báo trong file package.json.
+
 3. Thêm vào Gruntfile.
+
 4. Thêm vào task group nếu cần thiết.
 
 
 ##CÁCH CÀI ĐẶT 1 PLUGIN
+Chú ý: trước khi cài đặt plugin, ta phải di chuyển tới thư mục "_dev"
 Trong cửa sổ Terminal, gõ:
 
     npm i grunt-assemble --save-dev
     npm install grunt-contrib-watch --save-dev
 
-    ----------------------
-    Chú ý: trước khi cài đặt plugin, ta phải di chuyển tới thư mục "_dev"
 Sau khi cài đặt xong, ta phải khai báo tên plugin này trong file package.json, cách khai báo như sau:
 
     "devDependencies": {
