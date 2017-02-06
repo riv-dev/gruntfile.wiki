@@ -204,13 +204,12 @@ có nghĩa là tìm soát tất cả các ổ cứng, soát tất cả các thư
 Bạn cần thực hiện 4 bước:
 
 1. Cài đặt 1 plugin.
-
 2. Khai báo trong file package.json.
-
 3. Thêm vào Gruntfile.
-
 4. Thêm vào task group nếu cần thiết.
 
+##GỌI VÀ THỰC THI CÁC TASK
+    grunt.registerTask('default', ['watch:sass']);
 
 ##CÁCH CÀI ĐẶT 1 PLUGIN
 Chú ý: trước khi cài đặt plugin, ta phải di chuyển tới thư mục "_dev"
