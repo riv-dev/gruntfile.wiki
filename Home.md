@@ -62,7 +62,7 @@ Hai file linh hồn của Grunt là package.json và Gruntfile.js.
 Ví dụ.
 Ở đây ta dùng plugin tên "grunt-contrib-watch", cấu hình trong gruntjs.js như sau:
 
-grunt.initConfig({
+	grunt.initConfig({
 		watch: {
 			sass:{
 				files:['_sass/**/*.scss'],
