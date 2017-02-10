@@ -75,7 +75,7 @@ Ví dụ.
 	});
 
 
-#GIẢI THÍCH TÁC VỤ WATCH
+## GIẢI THÍCH TÁC VỤ WATCH
 Để biên dịch thư viện compass(CSS), dùng tiến trình watch, **grunt-watch** là 1 plugin dùng để build thư viện compass.
 
 Tiến trình này dùng để theo dõi các thay đổi trong file SASS và export thành file nén css.
