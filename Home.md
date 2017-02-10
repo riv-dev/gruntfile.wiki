@@ -59,8 +59,7 @@ Hai file linh hồn của Grunt là package.json và Gruntfile.js.
 
 # Cấu hình "grunt.initConfig"
 
-Ví dụ.
-Ở đây ta dùng plugin tên "grunt-contrib-watch", cấu hình trong gruntjs.js như sau:
+Tôi sẽ dùng một plugin tên "grunt-contrib-watch" để quan sát các thay đổi tập tin SASS và biên dịch sang tập tin file.min.css, cấu hình của plugin đó trong gruntjs.js như sau:
 
 	grunt.initConfig({
 		watch: {
