@@ -39,7 +39,7 @@ Hai file linh hồn của Grunt là package.json và Gruntfile.js.
       }
     }
 
-**Dưới đây là cách config một file Gruntfile.js:**
+**Dưới đây là cách cấu hình một file Gruntfile.js:**
 
     module.exports = function(grunt) {
 
@@ -49,7 +49,7 @@ Hai file linh hồn của Grunt là package.json và Gruntfile.js.
 	grunt.initConfig({});
 
 	// Load the plugin.
-	grunt.loadNpmTasks('grunt-contrib-uglify');
+	grunt.loadNpmTasks('grunt-...');
 
 	// Yêu cầu thực thi tác vụ, tên tác vụ mặc định là 'default'.
 	grunt.registerTask('default', ['ten-tac-vu']);
