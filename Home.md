@@ -75,7 +75,7 @@ Ví dụ.
 	});
 
 
-## GIẢI THÍCH TÁC VỤ WATCH
+### GIẢI THÍCH TÁC VỤ WATCH
 Để biên dịch thư viện compass(CSS), dùng tiến trình watch, **grunt-watch** là 1 plugin dùng để build thư viện compass.
 
 Tiến trình này dùng để theo dõi các thay đổi trong file SASS và export thành file nén css.
@@ -96,7 +96,7 @@ task **sass:{}** là tên tuỳ đặt, có thể có  **sass1:{}**, **sass2:{}*
 
 Tuỳ mỗi plugin mà chúng ta sẽ có các targets khác nhau.
 
-#TIẾN TRÌNH UGLIFY
+### TIẾN TRÌNH UGLIFY
 Để biên dịch/nén file JS, dùng tiến trình uglify,**grunt-contrib-uglify** là 1 plugin dùng để build thư viện JS. 
 
     uglify: {
@@ -109,7 +109,7 @@ Tuỳ mỗi plugin mà chúng ta sẽ có các targets khác nhau.
         }
     }
 
-#TIẾN TRÌNH ASSEMBLE
+### TIẾN TRÌNH ASSEMBLE
 
 Để biên dịch mã nguồn hiện tại, dùng tiến trình assemble, **grunt-assemble** là 1 plugin dùng để biên dịch dự án hiện tại.
 
