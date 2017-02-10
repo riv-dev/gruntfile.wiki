@@ -39,11 +39,11 @@ Hai file linh hồn của Grunt là package.json và Gruntfile.js.
       }
     }
 
-**Dưới đây là cách cấu hình một file Gruntfile.js:**
+**Dưới đây là cách cấu hình một tập tin Gruntfile.js:**
 
     module.exports = function(grunt) {
 
- 	// Khai báo các tác vụ trong tập tin package.json
+ 	// Khai báo các plugin trong tập tin package.json
 	var pkg = grunt.file.readJSON('package.json');
 
  	// Cấu hình dự án.
