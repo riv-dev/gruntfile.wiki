@@ -11,9 +11,9 @@ Những dự án nhỏ, có thể làm thủ công các công đoạn trên, nh�
 #DÙNG NHƯ THẾ NÀO
 Hai file linh hồn của Grunt là package.json và Gruntfile.js.
 
-- Package.json: Tập tin này được dùng để định nghĩa thông tin dự án, liệt kê các plugin sử dụng kèm theo version vào <s>task</s> **devDependencies**.
+- Package.json: Tập tin này được dùng để định nghĩa thông tin dự án, liệt kê các plugin sử dụng kèm theo version vào **devDependencies**.
 
-- Gruntfile.js: Được sử dụng để cấu hình, <s>kiểm soát,</s> thực thi các task.
+- Gruntfile.js: Được sử dụng để cấu hình, thực thi các task.
 
 
 **Dưới đây là một file package.json đơn giản:**
@@ -39,11 +39,28 @@ Hai file linh hồn của Grunt là package.json và Gruntfile.js.
       }
     }
 
-**Dưới đây là một file Gruntfile.js đơn giản:**
+**Dưới đây là cách config một file Gruntfile.js:**
 
     module.exports = function(grunt) {
 
 	var pkg = grunt.file.readJSON('package.json');
+
+ 	// Khai báo các tác vụ.
+	grunt.initConfig({});
+
+	// Load the plugin.
+	grunt.loadNpmTasks('grunt-contrib-uglify');
+
+	// Yêu cầu thực thi tác vụ, tên tác vụ mặc định là 'default'.
+	grunt.registerTask('default', ['ten-tac-vu']);
+
+
+
+
+
+
+
+
 	grunt.initConfig({
 		compass: {
 			dist: {
