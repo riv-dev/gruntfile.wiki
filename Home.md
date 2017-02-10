@@ -57,7 +57,25 @@ Hai file linh hồn của Grunt là package.json và Gruntfile.js.
 
     };
 
-#TIẾN TRÌNH WATCH
+# Cấu hình "grunt.initConfig"
+
+Ví dụ.
+Ở đây ta dùng plugin tên "grunt-contrib-watch", cấu hình trong gruntjs.js như sau:
+
+grunt.initConfig({
+		watch: {
+			sass:{
+				files:['_sass/**/*.scss'],
+				tasks:['compass','cmq','cssmin'],
+				options:{
+					nospawn:true
+				}
+			}
+		}
+	});
+
+
+#GIẢI THÍCH TÁC VỤ WATCH
 Để biên dịch thư viện compass(CSS), dùng tiến trình watch, **grunt-watch** là 1 plugin dùng để build thư viện compass.
 
 Tiến trình này dùng để theo dõi các thay đổi trong file SASS và export thành file nén css.
