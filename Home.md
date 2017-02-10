@@ -1,5 +1,5 @@
 #GRUNT LÀ GÌ.
-Grunt là 1 công cụ để biên dịch Less, Sass ra CSS. Nén CSS, JS ra Minify. Ghép nhiều file thành 1 file.
+Grunt là 1 công cụ để thiết lập và thực thi các tác vụ hỗ trợ trong phát triển dự án một cách tự động như: biên dịch Less, Sass ra CSS, nén CSS, JS ra Minify, ghép nhiều files thành 1 file. Người ta còn gọi Grunt là một TaskRunner. 
 
 Những dự án nhỏ, có thể làm thủ công các công đoạn trên, nhưng nếu có nhiều công việc cần làm thì thực hiện chúng một cách riêng rẽ đúng là cực hình. Khi đó bạn cần đến GRUNT để thực thi các công cụ đó hoàn toàn tự động.
 
@@ -11,9 +11,9 @@ Những dự án nhỏ, có thể làm thủ công các công đoạn trên, nh�
 #DÙNG NHƯ THẾ NÀO
 Hai file linh hồn của Grunt là package.json và Gruntfile.js.
 
-- Package.json: Tập tin này được dùng để định nghĩa thông tin dự án, liệt kê các plugin sử dụng kèm theo version vào task **devDependencies**.
+- Package.json: Tập tin này được dùng để định nghĩa thông tin dự án, liệt kê các plugin sử dụng kèm theo version vào <s>task</s> **devDependencies**.
 
-- Gruntfile.js: Được sử dụng để cấu hình, kiểm soát, thực thi các task.
+- Gruntfile.js: Được sử dụng để cấu hình, <s>kiểm soát,</s> thực thi các task.
 
 
 **Dưới đây là một file package.json đơn giản:**
