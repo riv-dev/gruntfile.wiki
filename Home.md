@@ -136,6 +136,7 @@ Load bằng vòng lập "for"
 # Đăng ký, thực thi tác vụ "grunt.registerTask()".
 
 Trong của sổ Terminal, ta chỉ cần gõ "grunt" thì tác vụ "watch" sẽ thực thi, cú pháp như sau:
+
     // Tên gọi tác vụ mặc định là "Default".
     grunt.registerTask('default', ['watch:sass']);
 
