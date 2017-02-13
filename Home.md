@@ -147,37 +147,6 @@ Hoặc đăng ký thực thi tác vụ theo nhóm.
 Trong của sổ Terminal, ta chỉ cần gõ "grunt dev" các tác vụ "assemble, watch, ten-tac-vu" lần lượt sẽ được thực thi.
 
 # BONUS
-**Ý nghĩa các tham số mặc định**
-
-expand: Đặt thành true để cho phép các tùy chọn dưới
-- cwd: Đường dẫn thư mục làm việc tương đối.
-- src: Các tập tin có mối liên hệ tới **cwd**.
-- dest: Thư mục làm việc hiện tại.
-- ext: ?.
-- flatten: Xoá tất cả đường dẫn tương đối, xem như các file nằm trong 1 thu mục gốc duy nhất.
-
-**Giải thích ý nghĩa các tham số viết tắt mặc định**
-
-- src—>source
-- dest—>destination
-- cwd—>Change Working Directory(Thay đổi thư muc lam việc)
-- ext—>extention
-
-**Các ký tự kèm theo:**
-
-Dấu ! có nghĩa là các file và các thư mục (folder) sẽ bị loại trừ. Ví dụ: !complete/** - có nghĩa là các file và các thư mục có trong thư mục "complete" sẽ không được truy cập tới.
-
-Dấu * hiểu đơn giản là ổ đĩa, nơi có chứa các tập tin cần nén. Còn ** nghĩa là các thư mục.
-
-Ví dụ:
-
-    '*',
-    '*/**',
-    '!dev/template/**',
-    '!compile/**',
-    '!complete/**'
-
-có nghĩa là tìm soát tất cả các ổ cứng, soát tất cả các thư mục có trong các ổ cứng đó, trừ các thư mục có trong các thư mục complete, complie, dev/template.
 
 ### TẠO 1 TASK ĐƠN GIẢN
 Bạn cần thực hiện 3 bước:
@@ -213,4 +182,36 @@ Trong cửa sổ Terminal, gõ:
     grunt-contrib-uglify
 
     grunt-contrib-cssmin
+
+**Ý nghĩa các tham số mặc định**
+
+expand: Đặt thành true để cho phép các tùy chọn dưới
+- cwd: Đường dẫn thư mục làm việc tương đối.
+- src: Các tập tin có mối liên hệ tới **cwd**.
+- dest: Thư mục làm việc hiện tại.
+- ext: ?.
+- flatten: Xoá tất cả đường dẫn tương đối, xem như các file nằm trong 1 thu mục gốc duy nhất.
+
+**Giải thích ý nghĩa các tham số viết tắt mặc định**
+
+- src—>source
+- dest—>destination
+- cwd—>Change Working Directory(Thay đổi thư muc lam việc)
+- ext—>extention
+
+**Các ký tự kèm theo:**
+
+Dấu ! có nghĩa là các file và các thư mục (folder) sẽ bị loại trừ. Ví dụ: !complete/** - có nghĩa là các file và các thư mục có trong thư mục "complete" sẽ không được truy cập tới.
+
+Dấu * hiểu đơn giản là ổ đĩa, nơi có chứa các tập tin cần nén. Còn ** nghĩa là các thư mục.
+
+Ví dụ:
+
+    '*',
+    '*/**',
+    '!dev/template/**',
+    '!compile/**',
+    '!complete/**'
+
+có nghĩa là tìm soát tất cả các ổ cứng, soát tất cả các thư mục có trong các ổ cứng đó, trừ các thư mục có trong các thư mục complete, complie, dev/template.
 
