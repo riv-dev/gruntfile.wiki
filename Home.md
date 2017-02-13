@@ -129,6 +129,7 @@ Load bằng vòng lập "for"
 			grunt.loadNpmTasks(taskName);
 		}
 	}
+**pkg** là liên kết dữ liệu ta lấy từ tập tin "package.json", biến này ta khai báo trên cùng ngay lúc ta cấu hình **grunt.initConfig**
 
 # Đăng ký, thực thi tác vụ "grunt.registerTask()".
 
