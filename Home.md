@@ -137,6 +137,13 @@ Load bằng vòng lập "for"
     grunt.registerTask('default', ['watch:sass']);
 Trong của sổ Terminal, ta chỉ cần gõ "grunt" thì tác vụ "watch" sẽ thực thi.
 
+Hoặc đăng ký thực thi tác vụ theo nhóm.
+
+    // Các tác vụ được nhóm lại với tên "dev".
+    grunt.registerTask('dev', ['assemble','watch','ABC','...']);
+
+Trong của sổ Terminal, ta chỉ cần gõ "grunt dev" các tác vụ "assemble, watch, ABC" lần lượt sẽ được thực thi.
+
 # BONUS
 **Ý nghĩa các tham số mặc định**
 
