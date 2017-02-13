@@ -112,7 +112,9 @@ Tuỳ mỗi plugin mà chúng ta sẽ có các targets khác nhau.
 - options: thư mục nguồn, thư mục chứa các file phát triển.
 - files: Thư mục đích, thư mục chứa các file sau khi biên dịch như html, css, js.
 
-# Load the plugin.
+# Load the plugin "grunt.loadNpmTasks()".
+
+# Đăng ký, thực thi tác vụ "grunt.registerTask()".
 
 **Ý nghĩa các tham số mặc định**
 expand: Đặt thành true để cho phép các tùy chọn dưới
