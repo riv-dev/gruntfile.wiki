@@ -87,7 +87,7 @@ Tuỳ mỗi plugin mà chúng ta sẽ có các targets khác nhau.
 
 #### THÊM MỘT VÍ DỤ KHÁC "TÁC VỤ ASSEMBLE"
 
-Để biên dịch mã nguồn hiện tại, dùng tiến trình assemble, **grunt-assemble** là 1 plugin dùng để biên dịch dự án hiện tại.
+Để biên dịch mã nguồn hiện tại, dùng tác vụ assemble, **grunt-assemble** là 1 plugin dùng để biên dịch dự án hiện tại.
 
     assemble: {
       options: {
