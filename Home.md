@@ -115,13 +115,14 @@ Tuỳ mỗi plugin mà chúng ta sẽ có các targets khác nhau.
 # Load the plugin "grunt.loadNpmTasks()".
 ### Ta có 2 cách load các plugin.
 #### Cách 1:
+#### Cách 2:
 
 # Đăng ký, thực thi tác vụ "grunt.registerTask()".
 
     // Default task(s).
     grunt.registerTask('default', ['watch:sass']);
 
-# Giải thích thêm các ý nghĩa tham số mặc định
+# BONUS
 **Ý nghĩa các tham số mặc định**
 expand: Đặt thành true để cho phép các tùy chọn dưới
 - cwd: Đường dẫn thư mục làm việc tương đối.
@@ -153,7 +154,7 @@ Ví dụ:
 
 có nghĩa là tìm soát tất cả các ổ cứng, soát tất cả các thư mục có trong các ổ cứng đó, trừ các thư mục có trong các thư mục complete, complie, dev/template.
 
-##TẠO 1 TASK ĐƠN GIẢN
+### TẠO 1 TASK ĐƠN GIẢN
 Bạn cần thực hiện 4 bước:
 
 1. Cài đặt 1 plugin.
@@ -161,7 +162,7 @@ Bạn cần thực hiện 4 bước:
 3. Thêm vào Gruntfile.
 4. Thêm vào task group nếu cần thiết.
 
-##CÁCH CÀI ĐẶT 1 PLUGIN
+### CÁCH CÀI ĐẶT 1 PLUGIN
 Chú ý: trước khi cài đặt plugin, ta phải di chuyển tới thư mục "_dev"
 
 Trong cửa sổ Terminal, gõ:
@@ -170,7 +171,7 @@ Trong cửa sổ Terminal, gõ:
     npm install grunt-contrib-watch --save-dev
 
 
-##Các plugin có thể áp dụng:
+### Các plugin có thể áp dụng:
 
     grunt-html-sitemap
 
