@@ -65,12 +65,14 @@ Tôi sẽ dùng một plugin tên "grunt-contrib-watch" để quan sát các tha
 		watch: {
 			sass:{
 				files:['_sass/**/*.scss'],
-				tasks:['compass','cmq','cssmin'],
+				tasks:['ten-tac-vu','ten-tac-vu','ten-tac-vu','...'],
 				options:{
 					nospawn:true
 				}
 			}
-		}
+		},
+                ten-tac-vu:{
+                },
 	});
 
 
@@ -101,7 +103,7 @@ Tuỳ mỗi plugin mà chúng ta sẽ có các targets khác nhau.
          'dest': ["path/folder/pages/**/*.hbs" ]
         }
       }
-    }
+    },
 
 **options:**
 - Các đường dẫn, file mặc định(hiểu như là default page).
@@ -140,9 +142,9 @@ Trong của sổ Terminal, ta chỉ cần gõ "grunt" thì tác vụ "watch" s�
 Hoặc đăng ký thực thi tác vụ theo nhóm.
 
     // Các tác vụ được nhóm lại với tên "dev".
-    grunt.registerTask('dev', ['assemble','watch','ABC','...']);
+    grunt.registerTask('dev', ['assemble','watch','ten-tac-vu','...']);
 
-Trong của sổ Terminal, ta chỉ cần gõ "grunt dev" các tác vụ "assemble, watch, ABC" lần lượt sẽ được thực thi.
+Trong của sổ Terminal, ta chỉ cần gõ "grunt dev" các tác vụ "assemble, watch, ten-tac-vu" lần lượt sẽ được thực thi.
 
 # BONUS
 **Ý nghĩa các tham số mặc định**
