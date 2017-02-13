@@ -115,10 +115,20 @@ Tuỳ mỗi plugin mà chúng ta sẽ có các targets khác nhau.
 # Load the plugin "grunt.loadNpmTasks()".
 ### Ta có 2 cách load các plugin.
 #### Cách 1:
+Load thủ công
+
     grunt.loadNpmTasks('grunt-A');
     grunt.loadNpmTasks('grunt-B');
     grunt.loadNpmTasks('grunt-C');
 #### Cách 2:
+Load bằng vòng lập "for"
+
+    var taskName;
+	for(taskName in pkg.devDependencies) {
+		if(taskName.substring(0, 6) == 'grunt-') {
+			grunt.loadNpmTasks(taskName);
+		}
+	}
 
 # Đăng ký, thực thi tác vụ "grunt.registerTask()".
 
