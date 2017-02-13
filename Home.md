@@ -167,7 +167,8 @@ Chú ý: trước khi cài đặt plugin, ta phải di chuyển tới thư mục
 Trong cửa sổ Terminal, gõ:
 
     npm i grunt-assemble --save-dev
-    npm install grunt-contrib-watch --save-dev
+    Hoặc
+    npm install grunt-assemble --save-dev
 
 
 ### Các plugin có thể áp dụng:
