@@ -75,19 +75,7 @@ Tôi sẽ dùng một plugin tên "grunt-contrib-watch" để quan sát các tha
 
 
 ### GIẢI THÍCH TÁC VỤ WATCH
-Để biên dịch thư viện compass(CSS), dùng tiến trình watch, **grunt-watch** là 1 plugin dùng để build thư viện compass.
-
-Tiến trình này dùng để theo dõi các thay đổi trong file SASS và export thành file nén css.
-
-    watch: {
-        sass:{
-            files:['_sass/**/*.scss'],
-            tasks:['compass','cmq','cssmin'],
-            options:{
-                nospawn:true
-            }
-        }
-    }
+Ở trên ta dùng "grunt-contrib-watch" để biên dịch thư viện compass(CSS).
 
 task **sass:{}** là tên tuỳ đặt, có thể có  **sass1:{}**, **sass2:{}**,...trong mỗi task, chúng ta có nhiều targets(files,tasks,options...).
 
