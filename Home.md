@@ -110,7 +110,9 @@ Tuỳ mỗi plugin mà chúng ta sẽ có các targets khác nhau.
 
 **dev:**
 - options: thư mục nguồn, thư mục chứa các file phát triển.
-- files: Thư mục đích, thuc mục chứa các file sau khi biên dịch như html, css, js.
+- files: Thư mục đích, thư mục chứa các file sau khi biên dịch như html, css, js.
+
+# Load the plugin.
 
 **Ý nghĩa các tham số mặc định**
 expand: Đặt thành true để cho phép các tùy chọn dưới
