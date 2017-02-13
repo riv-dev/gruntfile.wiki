@@ -113,8 +113,14 @@ Tuỳ mỗi plugin mà chúng ta sẽ có các targets khác nhau.
 - files: Thư mục đích, thư mục chứa các file sau khi biên dịch như html, css, js.
 
 # Load the plugin "grunt.loadNpmTasks()".
+### Ta có 2 cách để gọi thực thi tác vụ.
+#### Cách 1:
 
 # Đăng ký, thực thi tác vụ "grunt.registerTask()".
+
+// Default task(s).
+grunt.registerTask('default', ['watch:sass']);
+
 
 **Ý nghĩa các tham số mặc định**
 expand: Đặt thành true để cho phép các tùy chọn dưới
@@ -139,7 +145,6 @@ Dấu * hiểu đơn giản là ổ đĩa, nơi có chứa các tập tin cần 
 
 Ví dụ:
 
-
     '*',
     '*/**',
     '!dev/template/**',
@@ -155,9 +160,6 @@ Bạn cần thực hiện 4 bước:
 2. Khai báo trong file package.json.
 3. Thêm vào Gruntfile.
 4. Thêm vào task group nếu cần thiết.
-
-##GỌI VÀ THỰC THI CÁC TASK
-    grunt.registerTask('default', ['watch:sass']);
 
 ##CÁCH CÀI ĐẶT 1 PLUGIN
 Chú ý: trước khi cài đặt plugin, ta phải di chuyển tới thư mục "_dev"
