@@ -119,8 +119,9 @@ Tuỳ mỗi plugin mà chúng ta sẽ có các targets khác nhau.
 
 # Đăng ký, thực thi tác vụ "grunt.registerTask()".
 
-    // Default task(s).
+    // Tên gọi tác vụ mặc định là "Default".
     grunt.registerTask('default', ['watch:sass']);
+    ---> có nghĩa trong của sổ Terminal, ta chỉ cần gõ "grunt" thì tác vụ "watch" sẽ thực thi.
 
 # BONUS
 **Ý nghĩa các tham số mặc định**
