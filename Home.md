@@ -83,20 +83,7 @@ task **sass:{}** là tên tuỳ đặt, có thể có  **sass1:{}**, **sass2:{}*
 
 Tuỳ mỗi plugin mà chúng ta sẽ có các targets khác nhau.
 
-### TIẾN TRÌNH UGLIFY
-Để biên dịch/nén file JS, dùng tiến trình uglify,**grunt-contrib-uglify** là 1 plugin dùng để build thư viện JS. 
-
-    uglify: {
-	options: {
-	 banner: '/*! <%= pkg.name %> <%= grunt.template.today("yyyy-mm-dd") %> */\n'
-	},
-        build: {
-         src: 'src/<%= pkg.name %>.js',
-         dest: 'build/<%= pkg.name %>.min.js'
-        }
-    }
-
-### TIẾN TRÌNH ASSEMBLE
+### THÊM MỘT VÍ DỤ KHÁC "TÁC VỤ ASSEMBLE"
 
 Để biên dịch mã nguồn hiện tại, dùng tiến trình assemble, **grunt-assemble** là 1 plugin dùng để biên dịch dự án hiện tại.
 
