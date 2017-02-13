@@ -74,7 +74,7 @@ Tôi sẽ dùng một plugin tên "grunt-contrib-watch" để quan sát các tha
 	});
 
 
-### GIẢI THÍCH TÁC VỤ WATCH
+#### GIẢI THÍCH TÁC VỤ WATCH
 Ở trên ta dùng "grunt-contrib-watch" để biên dịch thư viện compass(CSS).
 
 task **sass:{}** là tên tuỳ đặt, có thể có  **sass1:{}**, **sass2:{}**,...trong mỗi task, chúng ta có nhiều targets(files,tasks,options...).
@@ -83,7 +83,7 @@ task **sass:{}** là tên tuỳ đặt, có thể có  **sass1:{}**, **sass2:{}*
 
 Tuỳ mỗi plugin mà chúng ta sẽ có các targets khác nhau.
 
-### THÊM MỘT VÍ DỤ KHÁC "TÁC VỤ ASSEMBLE"
+#### THÊM MỘT VÍ DỤ KHÁC "TÁC VỤ ASSEMBLE"
 
 Để biên dịch mã nguồn hiện tại, dùng tiến trình assemble, **grunt-assemble** là 1 plugin dùng để biên dịch dự án hiện tại.
 
@@ -124,6 +124,7 @@ Tuỳ mỗi plugin mà chúng ta sẽ có các targets khác nhau.
 
 # BONUS
 **Ý nghĩa các tham số mặc định**
+
 expand: Đặt thành true để cho phép các tùy chọn dưới
 - cwd: Đường dẫn thư mục làm việc tương đối.
 - src: Các tập tin có mối liên hệ tới **cwd**.
