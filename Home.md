@@ -113,15 +113,15 @@ Tuỳ mỗi plugin mà chúng ta sẽ có các targets khác nhau.
 - files: Thư mục đích, thư mục chứa các file sau khi biên dịch như html, css, js.
 
 # Load the plugin "grunt.loadNpmTasks()".
-### Ta có 2 cách để gọi thực thi tác vụ.
+### Ta có 2 cách load các plugin.
 #### Cách 1:
 
 # Đăng ký, thực thi tác vụ "grunt.registerTask()".
 
-// Default task(s).
-grunt.registerTask('default', ['watch:sass']);
+    // Default task(s).
+    grunt.registerTask('default', ['watch:sass']);
 
-
+# Giải thích thêm các ý nghĩa tham số mặc định
 **Ý nghĩa các tham số mặc định**
 expand: Đặt thành true để cho phép các tùy chọn dưới
 - cwd: Đường dẫn thư mục làm việc tương đối.
