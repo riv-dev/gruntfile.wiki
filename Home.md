@@ -155,12 +155,11 @@ Ví dụ:
 có nghĩa là tìm soát tất cả các ổ cứng, soát tất cả các thư mục có trong các ổ cứng đó, trừ các thư mục có trong các thư mục complete, complie, dev/template.
 
 ### TẠO 1 TASK ĐƠN GIẢN
-Bạn cần thực hiện 4 bước:
+Bạn cần thực hiện 3 bước:
 
 1. Cài đặt 1 plugin.
-2. Khai báo trong file package.json.
-3. Thêm vào Gruntfile.
-4. Thêm vào task group nếu cần thiết.
+2. Thêm vào Gruntfile.
+3. Thêm vào task group nếu cần thiết.
 
 ### CÁCH CÀI ĐẶT 1 PLUGIN
 Chú ý: trước khi cài đặt plugin, ta phải di chuyển tới thư mục "_dev"
