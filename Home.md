@@ -71,8 +71,8 @@ Tôi sẽ dùng một plugin tên "grunt-contrib-watch" để quan sát các tha
 				}
 			}
 		},
-                ten-tac-vu:{
-                },
+        ten-tac-vu:{
+        },
 	});
 
 
