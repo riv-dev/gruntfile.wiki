@@ -26,7 +26,7 @@ Hai file linh hồn của Grunt là package.json và Gruntfile.js.
       "scripts": {
        "test": "echo \"Error: no test specified\" && exit 1"
       },
-      "author": "Kouji Iha",
+      "author": "abc",
       "license": "BSD-2-Clause",
       "devDependencies": {
         "grunt": "~0.4.4",
